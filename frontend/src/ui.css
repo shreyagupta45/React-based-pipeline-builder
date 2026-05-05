@@ -1,0 +1,49 @@
+/* ui.css */
+
+.pipeline-canvas {
+  width: 100%;
+  height: 70vh;
+  flex: 1;
+  border-top: 3px solid #5a67d8;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.pipeline-canvas .react-flow__background {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.pipeline-canvas .react-flow__edge {
+  stroke: #5a67d8;
+  stroke-width: 2;
+}
+
+.pipeline-canvas .react-flow__edge.animated {
+  animation: flowAnimation 1s linear infinite;
+}
+
+@keyframes flowAnimation {
+  0% {
+    stroke-dasharray: 5, 5;
+    stroke-dashoffset: 10;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.pipeline-canvas .react-flow__handle {
+  background: #667eea;
+  border: 2px solid white;
+  width: 12px;
+  height: 12px;
+}
+
+.pipeline-canvas .react-flow__handle:hover {
+  background: #764ba2;
+}
+
+.pipeline-canvas .react-flow__minimap {
+  background: rgba(245, 247, 250, 0.9);
+  border: 2px solid #5a67d8;
+  border-radius: 8px;
+}
